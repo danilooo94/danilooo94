@@ -68,9 +68,6 @@ danilo@bh-lab:~$ neofetch --profile
   <a href="https://instagram.com/dan.cpp" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
-  <a href="https://www.linkedin.com/in/danilo-almeida-a16a2b137" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-  </a>
   <a href="mailto:danilooalmeida94@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
   </a>
